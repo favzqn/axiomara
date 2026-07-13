@@ -2,7 +2,7 @@
 
 Interactive Discrete Mathematics Simulator — a virtual math laboratory where abstract concepts become interactive experiences.
 
-**[Live Demo](https://fauzanse.github.io/axiomara)**
+**[Live Demo](https://favzqn.github.io/axiomara)**
 
 ## Modules
 
