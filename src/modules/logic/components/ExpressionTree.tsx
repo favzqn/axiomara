@@ -88,7 +88,7 @@ export default function ExpressionTree() {
   if (!parsedExpr) {
     return (
       <div className="rounded-lg border border-border bg-card p-4">
-        <h3 className="mb-2 text-sm font-semibold text-foreground uppercase tracking-wide">Expression Tree</h3>
+        <h3 className="mb-2 text-sm font-semibold text-foreground">Expression Tree</h3>
         <p className="text-sm text-muted-foreground">Parse an expression to see its tree.</p>
       </div>
     )
@@ -96,7 +96,7 @@ export default function ExpressionTree() {
 
   return (
     <div className="rounded-lg border border-border bg-card p-4">
-      <h3 className="mb-2 text-sm font-semibold text-foreground uppercase tracking-wide">Expression Tree</h3>
+      <h3 className="mb-2 text-sm font-semibold text-foreground">Expression Tree</h3>
       <svg ref={svgRef} className="w-full" style={{ maxHeight: 280 }} />
     </div>
   )

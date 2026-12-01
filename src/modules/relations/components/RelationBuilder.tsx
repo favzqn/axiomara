@@ -21,7 +21,7 @@ export default function RelationBuilder() {
 
   return (
     <div className="space-y-4">
-      <h3 className="text-sm font-semibold text-foreground uppercase tracking-wide flex items-center gap-2">
+      <h3 className="text-sm font-semibold text-foreground flex items-center gap-2">
         <Network className="size-4 text-emerald-600 dark:text-emerald-400" />
         Build Relation
       </h3>
@@ -81,7 +81,7 @@ export default function RelationBuilder() {
 
       {relation && (
         <div className="rounded-md border border-border bg-background px-4 py-3 space-y-2">
-          <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">R =</span>
+          <span className="text-xs font-semibold text-muted-foreground">R =</span>
           <div className="text-sm overflow-x-auto">
             <KaTeXRenderer math={`R = ${(() => {
               const pairs = relation.elements.map(([a, b]) => `(${a}, ${b})`).join(', ')

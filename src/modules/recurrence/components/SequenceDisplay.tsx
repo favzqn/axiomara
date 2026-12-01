@@ -13,7 +13,7 @@ export default function SequenceDisplay() {
     <div className="rounded-lg border border-border bg-card p-5">
       <div className="flex items-center gap-2 mb-4">
         <List className="size-4 text-emerald-700 dark:text-emerald-300" />
-        <h2 className="text-sm font-semibold tracking-wide uppercase text-foreground">
+        <h2 className="text-sm font-semibold text-foreground">
           Sequence by Iteration
         </h2>
       </div>
@@ -36,7 +36,7 @@ export default function SequenceDisplay() {
 
         {iterSteps.length > 0 && (
           <div className="rounded-md border border-border bg-background px-4 py-3">
-            <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">Computed Values</span>
+            <span className="text-xs font-semibold text-muted-foreground">Computed Values</span>
             <div className="mt-2 flex flex-wrap gap-1">
               {iterSteps.map((s, i) => (
                 <span

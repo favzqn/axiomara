@@ -21,7 +21,7 @@ export default function FunctionBuilder() {
     <div className="rounded-lg border border-border bg-card p-4 space-y-4">
       <div className="flex items-center gap-2">
         <Blocks className="size-4 text-emerald-700 dark:text-emerald-300" />
-        <h3 className="text-sm font-semibold text-foreground uppercase tracking-wide">
+        <h3 className="text-sm font-semibold text-foreground">
           Build Function
         </h3>
       </div>
@@ -55,14 +55,14 @@ export default function FunctionBuilder() {
       {currentFunction && (
         <div className="space-y-3">
           <div className="rounded-md border border-border bg-background px-3 py-2">
-            <div className="text-xs text-muted-foreground uppercase tracking-wide mb-1">
+            <div className="text-xs text-muted-foreground mb-1">
               Function Definition
             </div>
             <KaTeXRenderer math={toLatex(currentFunction)} display className="text-sm" />
           </div>
 
           <div className="rounded-md border border-border bg-background px-3 py-2">
-            <div className="text-xs text-muted-foreground uppercase tracking-wide mb-1">
+            <div className="text-xs text-muted-foreground mb-1">
               Range
             </div>
             <KaTeXRenderer

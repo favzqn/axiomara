@@ -94,7 +94,7 @@ export default function VennDiagram() {
 
   return (
     <div className="rounded-lg border border-border bg-card p-4">
-      <h3 className="mb-2 text-sm font-semibold text-foreground uppercase tracking-wide">Venn Diagram</h3>
+      <h3 className="mb-2 text-sm font-semibold text-foreground">Venn Diagram</h3>
       <svg ref={svgRef} className="w-full" style={{ maxHeight: 300 }} />
     </div>
   )

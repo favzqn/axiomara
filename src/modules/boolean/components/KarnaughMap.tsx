@@ -121,7 +121,7 @@ export default function KarnaughMap() {
 
   return (
     <div className="rounded-lg border border-border bg-card p-4">
-      <h3 className="mb-3 text-sm font-semibold text-foreground uppercase tracking-wide">Karnaugh Map</h3>
+      <h3 className="mb-3 text-sm font-semibold text-foreground">Karnaugh Map</h3>
 
       <div className="mb-3 flex flex-wrap gap-1.5">
         {Array.from({ length: maxMinterm + 1 }, (_, i) => (

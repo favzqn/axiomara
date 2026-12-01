@@ -34,7 +34,7 @@ export default function SetEditor() {
 
   return (
     <div className="space-y-4">
-      <h3 className="text-sm font-semibold text-foreground uppercase tracking-wide">Create Set</h3>
+      <h3 className="text-sm font-semibold text-foreground">Create Set</h3>
       <div className="space-y-2">
         <Input
           placeholder="Set name (e.g. A)"
@@ -57,7 +57,7 @@ export default function SetEditor() {
 
       {namedSets.length > 0 && (
         <div className="space-y-2">
-          <h3 className="text-sm font-semibold text-foreground uppercase tracking-wide">Sets</h3>
+          <h3 className="text-sm font-semibold text-foreground">Sets</h3>
           <div className="space-y-1.5">
             {namedSets.map((s) => (
               <div

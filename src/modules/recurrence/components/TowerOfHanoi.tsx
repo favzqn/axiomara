@@ -137,7 +137,7 @@ export default function TowerOfHanoi() {
 
   return (
     <div className="rounded-lg border border-border bg-card p-5">
-      <h2 className="mb-3 text-sm font-semibold tracking-wide uppercase text-foreground">
+      <h2 className="mb-3 text-sm font-semibold text-foreground">
         Tower of Hanoi
       </h2>
 

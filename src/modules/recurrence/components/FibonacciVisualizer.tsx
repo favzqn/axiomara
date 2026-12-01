@@ -88,7 +88,7 @@ export default function FibonacciVisualizer() {
 
   return (
     <div className="rounded-lg border border-border bg-card p-5">
-      <h2 className="mb-3 text-sm font-semibold tracking-wide uppercase text-foreground">
+      <h2 className="mb-3 text-sm font-semibold text-foreground">
         Fibonacci Sequence
       </h2>
       <div className="mb-3">

@@ -104,7 +104,7 @@ export default function PascalTriangle() {
     <div className="rounded-lg border border-border bg-card p-5">
       <div className="flex items-center gap-2 mb-3">
         <Grid3x3 className="size-4 text-emerald-700 dark:text-emerald-300" />
-        <h2 className="text-sm font-semibold tracking-wide uppercase text-foreground">
+        <h2 className="text-sm font-semibold text-foreground">
           Pascal's Triangle
         </h2>
       </div>

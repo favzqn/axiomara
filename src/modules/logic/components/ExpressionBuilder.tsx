@@ -35,7 +35,7 @@ export default function ExpressionBuilder() {
 
   return (
     <div className="space-y-4">
-      <h3 className="text-sm font-semibold text-foreground uppercase tracking-wide">Expression Builder</h3>
+      <h3 className="text-sm font-semibold text-foreground">Expression Builder</h3>
 
       <div className="flex flex-wrap gap-1">
         {variableButtons.map((v) => (

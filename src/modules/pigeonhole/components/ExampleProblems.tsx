@@ -24,7 +24,7 @@ export default function ExampleProblems() {
     <div className="rounded-lg border border-border bg-card p-5">
       <div className="flex items-center gap-2 mb-4">
         <Lightbulb className="size-4 text-emerald-700 dark:text-emerald-300" />
-        <h2 className="text-sm font-semibold tracking-wide uppercase text-foreground">
+        <h2 className="text-sm font-semibold text-foreground">
           Classic Problems
         </h2>
       </div>

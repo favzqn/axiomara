@@ -20,7 +20,7 @@ export default function PowerSetView() {
 
   return (
     <div className="rounded-lg border border-border bg-card p-4">
-      <h3 className="mb-2 text-sm font-semibold text-foreground uppercase tracking-wide">
+      <h3 className="mb-2 text-sm font-semibold text-foreground">
         Power Set Generator
       </h3>
       <div className="flex gap-2">

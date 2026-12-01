@@ -14,7 +14,7 @@ export default function RecurrenceSolver() {
     <div className="rounded-lg border border-border bg-card p-5">
       <div className="flex items-center gap-2 mb-4">
         <Binary className="size-4 text-emerald-700 dark:text-emerald-300" />
-        <h2 className="text-sm font-semibold tracking-wide uppercase text-foreground">
+        <h2 className="text-sm font-semibold text-foreground">
           Characteristic Equation Solver
         </h2>
       </div>
@@ -41,25 +41,25 @@ export default function RecurrenceSolver() {
         {charResult && (
           <div className="space-y-3">
             <div className="rounded-md border border-emerald-200 bg-emerald-50 px-4 py-3 dark:border-emerald-800 dark:bg-emerald-950">
-              <span className="text-xs font-semibold text-emerald-700 dark:text-emerald-300 uppercase tracking-wide">Characteristic Equation</span>
+              <span className="text-xs font-semibold text-emerald-700 dark:text-emerald-300">Characteristic Equation</span>
               <div className="mt-1.5">
                 <KaTeXRenderer math={charResult.latex} display />
               </div>
             </div>
 
             <div className="rounded-md border border-border bg-background px-4 py-3">
-              <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">Root Type</span>
+              <span className="text-xs font-semibold text-muted-foreground">Root Type</span>
               <p className="mt-1 text-sm font-medium text-foreground">{charResult.type}</p>
             </div>
 
             <div className="rounded-md border border-border bg-background px-4 py-3">
-              <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">General Solution</span>
+              <span className="text-xs font-semibold text-muted-foreground">General Solution</span>
               <p className="mt-1 text-sm font-mono text-foreground">{charResult.formula}</p>
             </div>
 
             {charResult.roots.length === 2 && (
               <div className="rounded-md border border-border bg-background px-4 py-3">
-                <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">Roots</span>
+                <span className="text-xs font-semibold text-muted-foreground">Roots</span>
                 <div className="mt-1 flex gap-4">
                   {charResult.roots.map((r, i) => (
                     <span key={i} className="font-mono text-sm text-foreground">

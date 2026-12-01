@@ -135,7 +135,7 @@ export default function RelationMatrix() {
   if (!matrix || matrix.length === 0) {
     return (
       <div className="rounded-lg border border-border bg-card p-4">
-        <h3 className="mb-2 text-sm font-semibold text-foreground uppercase tracking-wide flex items-center gap-2">
+        <h3 className="mb-2 text-sm font-semibold text-foreground flex items-center gap-2">
           <Grid3x3 className="size-4 text-emerald-600 dark:text-emerald-400" />
           Relation Matrix
         </h3>
@@ -146,7 +146,7 @@ export default function RelationMatrix() {
 
   return (
     <div className="rounded-lg border border-border bg-card p-4 space-y-3">
-      <h3 className="text-sm font-semibold text-foreground uppercase tracking-wide flex items-center gap-2">
+      <h3 className="text-sm font-semibold text-foreground flex items-center gap-2">
         <Grid3x3 className="size-4 text-emerald-600 dark:text-emerald-400" />
         Relation Matrix
       </h3>

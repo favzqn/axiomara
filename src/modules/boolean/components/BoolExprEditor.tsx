@@ -7,7 +7,7 @@ export default function BoolExprEditor() {
 
   return (
     <div className="space-y-4">
-      <h3 className="text-sm font-semibold text-foreground uppercase tracking-wide">Expression Editor</h3>
+      <h3 className="text-sm font-semibold text-foreground">Expression Editor</h3>
 
       <Input
         placeholder="e.g. AB + A'C + BC"

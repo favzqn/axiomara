@@ -47,7 +47,7 @@ export default function ProofViewer({ proof }: ProofViewerProps) {
   return (
     <div className="space-y-4">
       <div className="rounded-md border border-border bg-background px-4 py-3">
-        <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">
+        <span className="text-xs font-semibold text-muted-foreground">
           Statement to prove
         </span>
         <div className="mt-2">

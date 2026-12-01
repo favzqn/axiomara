@@ -35,7 +35,7 @@ export default function Calculator() {
     <div className="rounded-lg border border-border bg-card p-5">
       <div className="flex items-center gap-2 mb-4">
         <CalcIcon className="size-4 text-emerald-700 dark:text-emerald-300" />
-        <h2 className="text-sm font-semibold tracking-wide uppercase text-foreground">
+        <h2 className="text-sm font-semibold text-foreground">
           Calculator
         </h2>
       </div>
@@ -119,7 +119,7 @@ export default function Calculator() {
         {result && (
           <div className="space-y-3 pt-1">
             <div className="rounded-md border border-emerald-200 bg-emerald-50 px-4 py-3 dark:border-emerald-800 dark:bg-emerald-950">
-              <span className="text-xs font-semibold text-emerald-700 dark:text-emerald-300 uppercase tracking-wide">
+              <span className="text-xs font-semibold text-emerald-700 dark:text-emerald-300">
                 Result
               </span>
               <div className="mt-1.5">
@@ -131,7 +131,7 @@ export default function Calculator() {
             </div>
 
             <div className="rounded-md border border-border bg-background px-4 py-3">
-              <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">
+              <span className="text-xs font-semibold text-muted-foreground">
                 Step-by-step
               </span>
               <ol className="mt-2 space-y-1">

@@ -20,7 +20,7 @@ export default function AlgorithmVisualizer() {
 
   return (
     <div className="rounded-lg border border-border bg-card p-5">
-      <h2 className="mb-3 text-sm font-semibold tracking-wide uppercase text-foreground">
+      <h2 className="mb-3 text-sm font-semibold text-foreground">
         Run Algorithm
       </h2>
 
@@ -56,7 +56,7 @@ export default function AlgorithmVisualizer() {
 
       {dijkstraResult && selectedAlgo === 'dijkstra' && (
         <div className="mt-4 space-y-2">
-          <h3 className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">Dijkstra Result</h3>
+          <h3 className="text-xs font-semibold text-muted-foreground">Dijkstra Result</h3>
           <div className="rounded-md border border-border bg-background overflow-hidden">
             <table className="w-full text-xs">
               <thead>
@@ -84,7 +84,7 @@ export default function AlgorithmVisualizer() {
 
       {primResult && selectedAlgo === 'prim' && (
         <div className="mt-4 space-y-2">
-          <h3 className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">Prim MST Result</h3>
+          <h3 className="text-xs font-semibold text-muted-foreground">Prim MST Result</h3>
           <div className="rounded-md border border-border bg-background px-3 py-2">
             {primResult.edges.map(([from, to, w], i) => (
               <div key={i} className="text-xs font-mono py-0.5">
@@ -100,7 +100,7 @@ export default function AlgorithmVisualizer() {
 
       {kruskalResult && selectedAlgo === 'kruskal' && (
         <div className="mt-4 space-y-2">
-          <h3 className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">Kruskal MST Result</h3>
+          <h3 className="text-xs font-semibold text-muted-foreground">Kruskal MST Result</h3>
           <div className="rounded-md border border-border bg-background px-3 py-2">
             {kruskalResult.edges.map(([from, to, w], i) => (
               <div key={i} className="text-xs font-mono py-0.5">
@@ -116,7 +116,7 @@ export default function AlgorithmVisualizer() {
 
       {bfsResult.length > 0 && selectedAlgo === 'bfs' && (
         <div className="mt-4 space-y-2">
-          <h3 className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">BFS Traversal Order</h3>
+          <h3 className="text-xs font-semibold text-muted-foreground">BFS Traversal Order</h3>
           <div className="flex flex-wrap gap-1">
             {bfsResult.map((n, i) => (
               <span key={i} className="rounded bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-200 px-1.5 py-0.5 font-mono text-xs">
@@ -129,7 +129,7 @@ export default function AlgorithmVisualizer() {
 
       {dfsResult.length > 0 && selectedAlgo === 'dfs' && (
         <div className="mt-4 space-y-2">
-          <h3 className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">DFS Traversal Order</h3>
+          <h3 className="text-xs font-semibold text-muted-foreground">DFS Traversal Order</h3>
           <div className="flex flex-wrap gap-1">
             {dfsResult.map((n, i) => (
               <span key={i} className="rounded bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-200 px-1.5 py-0.5 font-mono text-xs">

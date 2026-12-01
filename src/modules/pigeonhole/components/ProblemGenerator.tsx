@@ -25,7 +25,7 @@ export default function ProblemGenerator() {
     <div className="rounded-lg border border-border bg-card p-5">
       <div className="flex items-center gap-2 mb-4">
         <Target className="size-4 text-emerald-700 dark:text-emerald-300" />
-        <h2 className="text-sm font-semibold tracking-wide uppercase text-foreground">
+        <h2 className="text-sm font-semibold text-foreground">
           Problem Generator
         </h2>
       </div>
@@ -60,7 +60,7 @@ export default function ProblemGenerator() {
 
         {result && (
           <div className="rounded-md border border-emerald-200 bg-emerald-50 px-4 py-3 dark:border-emerald-800 dark:bg-emerald-950">
-            <span className="text-xs font-semibold text-emerald-700 dark:text-emerald-300 uppercase tracking-wide">Basic Result</span>
+            <span className="text-xs font-semibold text-emerald-700 dark:text-emerald-300">Basic Result</span>
             <div className="mt-1.5">
               <KaTeXRenderer math={`\\lceil ${items} / ${containers} \\rceil = ${result.pigeonholes}`} display />
             </div>
@@ -73,7 +73,7 @@ export default function ProblemGenerator() {
 
         {minPigeons !== null && (
           <div className="rounded-md border border-border bg-background px-4 py-3">
-            <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">Minimum in largest box</span>
+            <span className="text-xs font-semibold text-muted-foreground">Minimum in largest box</span>
             <div className="mt-1.5">
               <KaTeXRenderer math={`\\lceil ${items} / ${containers} \\rceil = ${minPigeons}`} display />
             </div>
@@ -83,7 +83,7 @@ export default function ProblemGenerator() {
 
         {generalizedResult !== null && (
           <div className="rounded-md border border-border bg-background px-4 py-3">
-            <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">Generalized Check</span>
+            <span className="text-xs font-semibold text-muted-foreground">Generalized Check</span>
             <div className="mt-1.5">
               <KaTeXRenderer math={`${items} \\geq ${containers}(${r}-1) + 1 = ${containers * (r - 1) + 1} \\;\\Rightarrow\\; ${generalizedResult ? '\\text{Yes}' : '\\text{No}'}`} display />
             </div>

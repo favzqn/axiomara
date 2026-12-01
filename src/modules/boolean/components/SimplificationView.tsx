@@ -6,7 +6,7 @@ export default function SimplificationView() {
   if (simplification.length === 0) {
     return (
       <div className="rounded-lg border border-border bg-card p-4">
-        <h3 className="mb-2 text-sm font-semibold text-foreground uppercase tracking-wide">
+        <h3 className="mb-2 text-sm font-semibold text-foreground">
           Simplification Steps
         </h3>
         <p className="text-sm text-muted-foreground">Enter an expression and click Simplify.</p>
@@ -16,7 +16,7 @@ export default function SimplificationView() {
 
   return (
     <div className="rounded-lg border border-border bg-card p-4">
-      <h3 className="mb-3 text-sm font-semibold text-foreground uppercase tracking-wide">
+      <h3 className="mb-3 text-sm font-semibold text-foreground">
         Simplification Steps
       </h3>
       <div className="space-y-1.5">

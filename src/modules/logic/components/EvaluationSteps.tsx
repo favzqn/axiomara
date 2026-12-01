@@ -26,7 +26,7 @@ export default function EvaluationSteps() {
   if (!parsedExpr || variables.length === 0) {
     return (
       <div className="rounded-lg border border-border bg-card p-4">
-        <h3 className="mb-2 text-sm font-semibold text-foreground uppercase tracking-wide">Evaluation Steps</h3>
+        <h3 className="mb-2 text-sm font-semibold text-foreground">Evaluation Steps</h3>
         <p className="text-sm text-muted-foreground">Parse an expression to evaluate step by step.</p>
       </div>
     )
@@ -34,7 +34,7 @@ export default function EvaluationSteps() {
 
   return (
     <div className="rounded-lg border border-border bg-card p-4">
-      <h3 className="mb-3 text-sm font-semibold text-foreground uppercase tracking-wide">Evaluation Steps</h3>
+      <h3 className="mb-3 text-sm font-semibold text-foreground">Evaluation Steps</h3>
 
       <div className="mb-3 flex flex-wrap gap-1.5">
         {variables.map((v) => (

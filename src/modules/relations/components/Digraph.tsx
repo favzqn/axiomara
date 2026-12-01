@@ -181,7 +181,7 @@ export default function Digraph() {
   if (!relation) {
     return (
       <div className="rounded-lg border border-border bg-card p-4">
-        <h3 className="mb-2 text-sm font-semibold text-foreground uppercase tracking-wide flex items-center gap-2">
+        <h3 className="mb-2 text-sm font-semibold text-foreground flex items-center gap-2">
           <GitBranch className="size-4 text-emerald-600 dark:text-emerald-400" />
           Directed Graph
         </h3>
@@ -193,7 +193,7 @@ export default function Digraph() {
   return (
     <div className="rounded-lg border border-border bg-card p-4 space-y-3">
       <div className="flex items-center justify-between">
-        <h3 className="text-sm font-semibold text-foreground uppercase tracking-wide flex items-center gap-2">
+        <h3 className="text-sm font-semibold text-foreground flex items-center gap-2">
           <GitBranch className="size-4 text-emerald-600 dark:text-emerald-400" />
           Directed Graph
         </h3>

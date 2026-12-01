@@ -78,7 +78,7 @@ export default function SetVisualizer() {
 
   return (
     <div className="rounded-lg border border-border bg-card p-5">
-      <h2 className="mb-3 text-sm font-semibold tracking-wide uppercase text-foreground">
+      <h2 className="mb-3 text-sm font-semibold text-foreground">
         Venn Diagram
       </h2>
       <svg ref={svgRef} className="w-full" style={{ maxHeight: 300 }} />

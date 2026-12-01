@@ -30,7 +30,7 @@ export default function OperationPanel() {
 
   return (
     <div className="space-y-4">
-      <h3 className="text-sm font-semibold text-foreground uppercase tracking-wide">Operation</h3>
+      <h3 className="text-sm font-semibold text-foreground">Operation</h3>
       <select
         value={op}
         onChange={(e) => { setOp(e.target.value as SetOperation); setSelected([]) }}

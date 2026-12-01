@@ -1,6 +1,6 @@
 # Axiomara
 
-Interactive Discrete Mathematics Simulator — a virtual math laboratory where abstract concepts become interactive experiences.
+Interactive Discrete Mathematics Simulator. A virtual math laboratory where abstract concepts become interactive experiences.
 
 **[Live Demo](https://favzqn.github.io/axiomara)**
 
@@ -22,15 +22,15 @@ Interactive Discrete Mathematics Simulator — a virtual math laboratory where a
 
 ## Tech Stack
 
-- **Framework:** React 19 + TypeScript 6
-- **Build:** Vite 8
-- **Styling:** Tailwind CSS 4
-- **State:** Zustand 5
-- **Visualization:** D3.js 7
-- **Math:** KaTeX 0.17
-- **UI:** Radix UI primitives (shadcn/ui pattern)
-- **PWA:** vite-plugin-pwa (offline support, installable)
-- **Tests:** Vitest (132 unit) + Playwright (69 E2E)
+- Framework: React 19 + TypeScript 6
+- Build: Vite 8
+- Styling: Tailwind CSS 4
+- State: Zustand 5
+- Visualization: D3.js 7
+- Math: KaTeX 0.17
+- UI: Radix UI primitives (shadcn/ui pattern)
+- PWA: vite-plugin-pwa (offline support, installable)
+- Tests: Vitest (132 unit) + Playwright (69 E2E)
 
 ## Getting Started
 
@@ -79,7 +79,7 @@ Each module follows the same pattern: pure computation in `engine.ts`, reactive 
 
 ## Course Alignment
 
-Built as a companion tool for university Discrete Mathematics courses. Theory content follows the Feynman technique — simple explanations, everyday analogies, formal notation, and key insights. Each topic includes real-world applications and references to mathematicians (Pascal, Euler, Cantor, Ramanujan, Erdős).
+Built as a companion tool for university Discrete Mathematics courses. Theory content follows the Feynman technique: simple explanations, everyday analogies, formal notation, and key insights. Each topic includes real-world applications and references to mathematicians (Pascal, Euler, Cantor, Ramanujan, Erdős).
 
 ## License
 

@@ -35,7 +35,7 @@ export default function PropertyChecker() {
     <div className="rounded-lg border border-border bg-card p-4 space-y-4">
       <div className="flex items-center gap-2">
         <ShieldCheck className="size-4 text-emerald-700 dark:text-emerald-300" />
-        <h3 className="text-sm font-semibold text-foreground uppercase tracking-wide">
+        <h3 className="text-sm font-semibold text-foreground">
           Properties & Operations
         </h3>
       </div>
@@ -67,7 +67,7 @@ export default function PropertyChecker() {
       )}
 
       <div className="space-y-2">
-        <label className="text-xs font-semibold text-muted-foreground uppercase tracking-wide">
+        <label className="text-xs font-semibold text-muted-foreground">
           Second Function (g) — mappings
         </label>
         <input
@@ -84,7 +84,7 @@ export default function PropertyChecker() {
 
       {composedFunction && (
         <div className="rounded-md border border-indigo-200 bg-indigo-50 px-3 py-2 dark:border-indigo-800 dark:bg-indigo-950">
-          <div className="text-xs text-indigo-600 dark:text-indigo-400 uppercase tracking-wide mb-1">
+          <div className="text-xs text-indigo-600 dark:text-indigo-400 mb-1">
             Composed Function
           </div>
           <KaTeXRenderer math={toLatex(composedFunction)} display className="text-sm" />
@@ -98,12 +98,12 @@ export default function PropertyChecker() {
 
       {inverseResult && (
         <div className="rounded-md border border-purple-200 bg-purple-50 px-3 py-2 dark:border-purple-800 dark:bg-purple-950">
-          <div className="text-xs text-purple-600 dark:text-purple-400 uppercase tracking-wide mb-1">
+          <div className="text-xs text-purple-600 dark:text-purple-400 mb-1">
             Inverse Function
           </div>
           <KaTeXRenderer math={toLatex(inverseResult)} display className="text-sm" />
           <div className="mt-2">
-            <div className="text-xs text-purple-600 dark:text-purple-400 uppercase tracking-wide mb-1">
+            <div className="text-xs text-purple-600 dark:text-purple-400 mb-1">
               Inverse Mapping Diagram
             </div>
             <KaTeXRenderer math={mappingDiagramToLatex(inverseResult)} display className="text-sm" />

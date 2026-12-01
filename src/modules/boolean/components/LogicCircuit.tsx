@@ -256,7 +256,7 @@ export default function LogicCircuit() {
 
   return (
     <div className="rounded-lg border border-border bg-card p-4">
-      <h3 className="mb-3 text-sm font-semibold text-foreground uppercase tracking-wide">Logic Circuit</h3>
+      <h3 className="mb-3 text-sm font-semibold text-foreground">Logic Circuit</h3>
       <p className="mb-2 text-xs text-muted-foreground">
         Use A–D variables, + for OR, adjacency for AND, ' for NOT. Example: AB + C' or (A+B)C
       </p>

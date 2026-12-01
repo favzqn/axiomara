@@ -161,7 +161,7 @@ export default function MappingDiagram() {
 
   return (
     <div className="rounded-lg border border-border bg-card p-4">
-      <h3 className="mb-2 text-sm font-semibold text-foreground uppercase tracking-wide">
+      <h3 className="mb-2 text-sm font-semibold text-foreground">
         Mapping Diagram
       </h3>
       <svg ref={svgRef} className="w-full" style={{ maxHeight: 220 }} />
